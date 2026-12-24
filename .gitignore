@@ -1,0 +1,4 @@
+models/
+bridge.log
+*.log
+.vscode/
